@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0435-non-overlapping-intervals) |
 | [0542-01-matrix](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0678-valid-parenthesis-string) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1872-stone-game-viii](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/1872-stone-game-viii) |
 ## Minimax
 |  |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0743-network-delay-time](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/1631-path-with-minimum-effort) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/3286-find-a-safe-walk-through-a-grid) |
 ## Counting
@@ -324,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/1020-number-of-enclaves) |
@@ -352,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0994-rotting-oranges) |
@@ -391,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0210-course-schedule-ii) |
 | [0743-network-delay-time](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0990-satisfiability-of-equality-equations](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0990-satisfiability-of-equality-equations) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1584-min-cost-to-connect-all-points](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/1584-min-cost-to-connect-all-points) |
@@ -411,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0787-cheapest-flights-within-k-stops) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/3286-find-a-safe-walk-through-a-grid) |
 ## Dijkstra's Algorithm
 |  |
