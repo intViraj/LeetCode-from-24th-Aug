@@ -5,13 +5,13 @@ class Solution {
 
             Arrays.fill(graph[i],Integer.MAX_VALUE);
         }
-        for(int i=0;i<n;i++){
-            for(int j=0;j<n;j++){
-                if(i==j){
-                    graph[i][j]=0;
-                }
-            }
-        }
+        // for(int i=0;i<n;i++){
+        //     for(int j=0;j<n;j++){
+        //         if(i==j){
+        //             graph[i][j]=0;
+        //         }
+        //     }
+        // }
 
         for(int [] i : edges){
             int u=i[0];
@@ -37,6 +37,10 @@ class Solution {
         for(int i=0;i<n;i++){
             int cnt=0;
             for(int j=0;j<n;j++){
+                if(i==j){
+                    graph[i][j]=0;
+                    continue;
+                }
                 if(graph[i][j]<=distanceThreshold){
                     cnt++;
                 }
