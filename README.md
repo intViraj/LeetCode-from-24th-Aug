@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0455-assign-cookies) |
 | [0542-01-matrix](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0542-01-matrix) |
 | [0621-task-scheduler](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0621-task-scheduler) |
+| [0721-accounts-merge](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0733-flood-fill) |
 | [0778-swim-in-rising-water](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0778-swim-in-rising-water) |
 | [0846-hand-of-straights](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0846-hand-of-straights) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0355-design-twitter](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0355-design-twitter) |
 | [0621-task-scheduler](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0621-task-scheduler) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0721-accounts-merge](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0721-accounts-merge) |
 | [0846-hand-of-straights](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0846-hand-of-straights) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0621-task-scheduler) |
+| [0721-accounts-merge](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0721-accounts-merge) |
 | [0846-hand-of-straights](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0846-hand-of-straights) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
@@ -144,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0127-word-ladder](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0127-word-ladder) |
 | [0678-valid-parenthesis-string](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0678-valid-parenthesis-string) |
+| [0721-accounts-merge](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0721-accounts-merge) |
 | [0990-satisfiability-of-equality-equations](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0990-satisfiability-of-equality-equations) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
@@ -182,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0200-number-of-islands) |
+| [0721-accounts-merge](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0721-accounts-merge) |
 | [0778-swim-in-rising-water](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0785-is-graph-bipartite) |
 | [0990-satisfiability-of-equality-equations](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0990-satisfiability-of-equality-equations) |
@@ -330,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0543-diameter-of-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0662-maximum-width-of-binary-tree) |
+| [0721-accounts-merge](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0778-swim-in-rising-water) |
@@ -360,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0542-01-matrix) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0662-maximum-width-of-binary-tree) |
+| [0721-accounts-merge](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0778-swim-in-rising-water) |
