@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1765-map-of-highest-peak](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/1765-map-of-highest-peak) |
 | [1872-stone-game-viii](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/1872-stone-game-viii) |
 | [2097-valid-arrangement-of-pairs](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/2097-valid-arrangement-of-pairs) |
+| [2498-frog-jump-ii](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/2498-frog-jump-ii) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0678-valid-parenthesis-string) |
 | [0846-hand-of-straights](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0860-lemonade-change) |
+| [2498-frog-jump-ii](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/2498-frog-jump-ii) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Sorting
 |  |
@@ -248,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0703-kth-largest-element-in-a-stream](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0778-swim-in-rising-water](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/0778-swim-in-rising-water) |
 | [1631-path-with-minimum-effort](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/1631-path-with-minimum-effort) |
+| [2498-frog-jump-ii](https://github.com/intViraj/LeetCode-from-24th-Aug/tree/master/2498-frog-jump-ii) |
 ## Binary Tree
 |  |
 | ------- |
